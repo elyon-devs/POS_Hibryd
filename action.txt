@@ -1,0 +1,2 @@
+"start": "flask --app src/index run",
+"test": "flask --app src/index run --debug"
